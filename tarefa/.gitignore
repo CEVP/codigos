@@ -1,0 +1,11 @@
+.venv/
+venv/
+env/
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+mutants/
+.mutmut-cache
+.vscode/
+.idea/
